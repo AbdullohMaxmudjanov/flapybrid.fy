@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Div va Class Misoli</title>
+    <style>
+        .box {
+            border: 2px solid black;
+            margin: 10px;
+            padding: 10px;
+        }
+        .blue-box {
+            background-color: lightblue;
+        }
+        .yellow-box {
+            background-color: lightyellow;
+            border: 2px dashed red;
+        }
+        .green-box {
+            background-color: lightgreen;
+        }
+        .bold-text {
+            font-weight: bold;
+        }
+        .button {
+            background-color: yellow;
+            border: 1px solid black;
+            padding: 5px 10px;
+            cursor: pointer;
+            display: inline-block;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="box blue-box">
+        <p class="bold-text">Salom, bu mening birinchi divim!</p>
+        <p>Bu yerda men div va class haqida ko'proq bilib olishim mumkin.</p>
+    </div>
+    
+    <div class="box blue-box">
+        <p class="bold-text">Ikkinchi div!</p>
+        <p>Bu boshqa bir misol bo'lib, class orqali hamma joyda bir xil stilni qollash mumkin.</p>
+    </div>
+    
+    <div class="box yellow-box">
+        <p class="bold-text">Yangi bolim: Kontent!</p>
+        <p>Bu yerda siz yangiliklar yoki boshqa ma'lumotlarni joylashtirishingiz mumkin.</p>
+        <span class="button">Shu yerni bosing!</span>
+    </div>
+    
+    <div class="box green-box">
+        <p>Bu footer bolimi. Bu yerda ma'lumot yoki havolalar bolishi mumkin.</p>
+    </div>
+</body>
+</html>

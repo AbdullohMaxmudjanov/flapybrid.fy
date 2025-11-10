@@ -1,0 +1,19 @@
+p{
+    color:yellow;
+    font-weight: center;
+    text-align: center;
+}
+
+h1{
+    color: red;
+}
+
+h3{
+    color:blue;
+    text-align: left;
+}
+
+p{
+    color: green;
+    text-align: right;
+}

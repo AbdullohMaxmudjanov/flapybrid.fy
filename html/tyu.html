@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interaktiv Olma Rasm</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial, sans-serif;
+        }
+        img {
+            max-width: 100%;                        
+            height: auto;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Rasm ustidagi interaktiv hududlar</h2>
+    
+    <img src="https://upload.wikimedia.org/wikipedia/commons/1/15/Red_Apple.jpg" usemap="#interactive-map" alt="Olma rasmi">
+
+    <map name="interactive-map">
+        <!-- To'rtburchak shaklidagi hudud -->
+        <area shape="rect" coords="34,44,170,150" alt="Google" href="https://www.google.com" target="_blank">
+        <area shape="rect" coords="250,100,300,50" alt="Instagram" href="https://www.instagram.com" target="_blank">
+
+        <!-- Uchburchak shaklidagi hudud -->
+        <area shape="poly" coords="200,100,250,150,150,150" alt="Telegram" href="https://www.telegram.org">
+    </map>
+
+</body>
+</html>
